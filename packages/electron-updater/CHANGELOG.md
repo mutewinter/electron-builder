@@ -1,5 +1,10 @@
 ## 7.0.0-alpha.13
 
+## 7.0.0-alpha.18
+### Patch Changes
+
+- Fix(updater): the exported `autoUpdater` behaves like the updater it stands for: `instanceof`, the `in` operator, `Object.keys`, property descriptors and repeated reads of a method give the same results as on that updater; methods stay bound to the export, so `setInterval(autoUpdater.checkForUpdates, ms)` keeps working and a listener added with `autoUpdater.quitAndInstall` can be removed with it _[`#10795`](https://github.com/electron-userland/electron-builder/pull/10795) [`acc9f45`](https://github.com/electron-userland/electron-builder/commit/acc9f458ec821e5b8a563a0b8abc279de1e241d8)_
+
 ## 7.0.0-alpha.17
 ### Major Changes
 
